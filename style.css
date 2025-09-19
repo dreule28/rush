@@ -1,0 +1,41 @@
+Users/dreule/discovery_piscine/styles.css
+/* Generic styles for consistency across pages */
+:root {
+  --navbar-height: 56px; /* default Bootstrap navbar height */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Prevent content hiding behind fixed-top navbar */
+  padding-top: var(--navbar-height);
+}
+
+/* Ensure section anchors aren't hidden by fixed navbar */
+section {
+  scroll-margin-top: calc(var(--navbar-height) + 16px);
+}
+
+.content-offset {
+  /* Extra spacing for hero area below fixed navbar on small screens */
+  margin-top: 0.5rem;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .profile-img {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+.section-heading {
+  font-weight: 700;
+}
